@@ -1,0 +1,6 @@
+x,y,nota
+0,1,"hola, mundo"
+1,2,"dice ""hola"""
+2,5,"primera línea
+segunda línea"
+3,10,fin

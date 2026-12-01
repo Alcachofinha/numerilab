@@ -1,0 +1,5 @@
+1. Abrir GUIA_TESTEO_AMIGO.md en un visor Markdown o editor de texto.
+2. Abrir https://numerilab.vercel.app
+3. Usar los archivos de la carpeta archivos. Los inválidos son intencionales.
+4. Completar RESULTADOS.md y adjuntar capturas de los fallos.
+Todos los datos son sintéticos. El paquete no contiene credenciales.

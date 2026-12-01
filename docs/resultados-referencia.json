@@ -1,0 +1,82 @@
+{
+  "description": "Casos sintéticos reproducibles. No son mediciones experimentales.",
+  "roots": {
+    "bisection": {
+      "value": 1.4142135623260401,
+      "reference": 1.4142135623730951,
+      "absoluteError": 4.705502654189786e-11,
+      "iterations": 34,
+      "converged": true
+    },
+    "newton": {
+      "value": 1.4142135623730951,
+      "reference": 1.4142135623730951,
+      "absoluteError": 0,
+      "iterations": 5,
+      "converged": true
+    },
+    "secant": {
+      "value": 1.4142135623730951,
+      "reference": 1.4142135623730951,
+      "absoluteError": 0,
+      "iterations": 7,
+      "converged": true
+    }
+  },
+  "integration": {
+    "reference": 0.3333333333333333,
+    "trapezoid": 0.3350000000000001,
+    "simpson": 0.33333333333333337
+  },
+  "thermal": {
+    "parameters": {
+      "initial": 90,
+      "ambient": 20,
+      "k": 0.08,
+      "end": 50,
+      "h": 0.5
+    },
+    "referenceFinal": 21.282094722211394,
+    "eulerError": {
+      "mae": 0.3184145485635761,
+      "rmse": 0.3502009113257693,
+      "max": 0.5237907019396602
+    },
+    "rk4Error": {
+      "mae": 3.47679528784279e-7,
+      "rmse": 3.815097391489791e-7,
+      "max": 5.679964871774246e-7
+    },
+    "convergenceColumns": [
+      "h",
+      "Euler final absolute error",
+      "RK4 final absolute error",
+      "steps"
+    ],
+    "convergence": [
+      [
+        0.5,
+        0.10117236709191957,
+        1.1311552228221444e-7,
+        100
+      ],
+      [
+        0.25,
+        0.050938459810897285,
+        6.952788567105017e-9,
+        200
+      ],
+      [
+        0.125,
+        0.025555992958231855,
+        4.3094772195217956e-10,
+        400
+      ]
+    ],
+    "fit": {
+      "k": 0.07999999999999999,
+      "initial": 89.99999999999996,
+      "rmse": 1.6490660035850808e-14
+    }
+  }
+}
